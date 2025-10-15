@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="layout :: layout(~{::section})">
+<head>
+    <title>Servicios</title>
+    <link rel="stylesheet" th:href="@{/css/main.css}">
+</head>
+<body>
+<section class="services-section">
+    <div class="services-container">
+        <h1 class="services-title">Nuestros Servicios</h1>
+        <ul class="services-list">
+            <li class="service-card">🏅 Escuela de formación en patinaje recreativo y competitivo.</li>
+            <li class="service-card">👨‍👩‍👧‍👦 Clases personalizadas para todas las edades.</li>
+            <li class="service-card">💪 Preparación física y acondicionamiento deportivo.</li>
+            <li class="service-card">⛸️ Alquiler de pista para entrenamientos privados.</li>
+            <li class="service-card">📣 Asesoría y acompañamiento en competencias locales y nacionales.</li>
+        </ul>
+    </div>
+</section>
+</body>
+</html>
+

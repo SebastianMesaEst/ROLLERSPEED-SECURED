@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="layout :: layout">
+<section>
+  <h1>Nuevo Evento</h1>
+  <form th:action="@{/events/save}" th:object="${event}" method="post">
+    <label>Título</label>
+    <input type="text" th:field="*{title}" required />
+    <label>Descripción</label>
+    <textarea th:field="*{description}" rows="4"></textarea>
+    <button type="submit">Guardar</button>
+  </form>
+</section>
+</html>

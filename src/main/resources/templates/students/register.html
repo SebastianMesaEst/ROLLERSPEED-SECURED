@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="layout :: layout(~{::section})">
+<section class="container my-5">
+
+    <h2 class="text-center fw-bold text-success mb-4">Registro de Estudiante</h2>
+
+    <form th:action="@{/students/save}" th:object="${student}" method="post" class="card p-4 shadow-sm border-0">
+        <div class="mb-3">
+            <label class="form-label">Nombre:</label>
+            <input type="text" th:field="*{name}" class="form-control" placeholder="Nombre completo" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Edad:</label>
+            <input type="number" th:field="*{age}" class="form-control" placeholder="Edad" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email:</label>
+            <input type="email" th:field="*{email}" class="form-control" placeholder="correo@ejemplo.com" required>
+        </div>
+
+        <div class="text-center">
+            <button type="submit" class="btn btn-success">Guardar</button>
+            <a th:href="@{/students/list}" class="btn btn-secondary">Ver Lista</a>
+        </div>
+    </form>
+
+</section>
+</html>

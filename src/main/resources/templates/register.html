@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="layout :: layout(~{::section})">
+<head>
+    <title>Registro - Rollerspeed</title>
+    <link rel="stylesheet" th:href="@{/css/main.css}" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<section class="container my-5">
+
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">Registro en Rollerspeed</h2>
+        <p class="lead">Aquí podrás inscribir estudiantes e instructores en la escuela de patinaje.</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Registro de Estudiantes -->
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-success fw-bold">👩‍🎓 Registro de Estudiantes</h4>
+                    <p class="card-text">Formulario para inscribir nuevos estudiantes en la escuela.</p>
+                    <a th:href="@{/students/register}" class="btn btn-outline-success">Registrar estudiante</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registro de Instructores -->
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body text-center">
+                    <h4 class="card-title text-info fw-bold">🏅 Registro de Instructores</h4>
+                    <p class="card-text">Formulario para inscribir instructores que harán parte del equipo.</p>
+                    <a th:href="@{/instructors/register}" class="btn btn-outline-info">Registrar instructor</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+</body>
+</html>

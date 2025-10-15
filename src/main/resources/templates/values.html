@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="layout :: layout(~{::section})">
+<head>
+    <title>Valores</title>
+    <link rel="stylesheet" th:href="@{/css/main.css}">
+</head>
+<body>
+<section class="values-section">
+    <div class="values-container">
+        <h1 class="values-title">Nuestros Valores</h1>
+        <ul class="values-list">
+            <li class="value-card"><strong>📏 Disciplina:</strong> La base del progreso en el deporte y en la vida.</li>
+            <li class="value-card"><strong>🤝 Respeto:</strong> Por los compañeros, entrenadores y el entorno.</li>
+            <li class="value-card"><strong>🤜🤛 Trabajo en equipo:</strong> El éxito es más grande cuando se comparte.</li>
+            <li class="value-card"><strong>🔥 Perseverancia:</strong> Superar retos y nunca rendirse.</li>
+            <li class="value-card"><strong>❤️ Pasión:</strong> El motor que impulsa cada entrenamiento y competencia.</li>
+        </ul>
+    </div>
+</section>
+</body>
+</html>
+

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<nav th:fragment="navbar" class="navbar">
+    <!-- Logo -->
+    <a th:href="@{/}">
+        <img src="/images/logo.png" alt="RollerSpeed Logo" class="logo-img">
+    </a>
+
+    <!-- Menú -->
+    <ul>
+        <li><a th:href="@{/mission}">Misión</a></li>
+        <li><a th:href="@{/vision}">Visión</a></li>
+        <li><a th:href="@{/values}">Valores</a></li>
+        <li><a th:href="@{/services}">Servicios</a></li>
+        <li><a th:href="@{/events}">Eventos</a></li>
+    </ul>
+</nav>
+</html>
